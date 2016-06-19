@@ -1,1 +1,3 @@
-Welcome to the tbks wiki!
+Welcome to the tbks wiki! Coming soon...
+
+[yedigun.com](http://www.yedigun.com)
