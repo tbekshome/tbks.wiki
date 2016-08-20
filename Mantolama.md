@@ -1,0 +1,3 @@
+[Mantolama Nedir](http://www.yedigun.com/mantolama-nedir-fiyatlari) : Mantolama binalarda ısı kayıp ve kazançlarını önlemek amacıyla, içten dıştan ve ortadan olmak üzere üç farklı teknik ve her tekniğe uygun ısı yalıtımı malzemeleri kullanılarak yapılan izolasyon uygulamasıdır.
+
+Mantolamanın temel amacı bir yapının dışa bakan bileşenlerinin içinden ısı akışını ve aktarımını kontrol etmek ve böylece soğuk mevsimlerde aşırı ısı kaybını, sıcak havalarda aşırı ısı kazanımını önlemektir. Bu kontrol, bir yapıda insan konforunun sağlanması için kullanılan ısıtma ve soğutma teçhizatlarının ihtiyaç duyduğu enerji miktarını oldukça azaltabilir.
