@@ -1,0 +1,7 @@
+İç  cephe boyaları yaşam alanlarımızı güzelleştiren ve duvar yüzeyinde koruyucu bir tabaka meydana getiren, emülsiyon esaslı, mat malzemelerdir. Mat oldukları için hem homojen bir aydınlık verirler hem de yüksek miktardaki mat dolgular plastik boyaların nefes almasını sağlarlar. Evlerin iç duvarlarında kullanılan boyalar su ve solvent bazlı olmak üzere iki farklı şekilde üretilmektedir. [İç cephe boya fiyatları](http://www.yedigun.com/ic-cephe-boya) kullanılacak ürünlere ve yapılacak uygulamanın özelliğine göre değişiklik göstermektedir
+
+Tüm yüzey kontrol edilmeli, arızalı ve delik kısımlar tamir edilmelidir. Eski yüzeylerde, kabarmış boya yüzeyleri raspalanarak kaldırılmalı, gerekli tamirat yapılmalıdır. Yeni yüzeylere macun çekilmeli ve gözenekler doldurulmalıdır. Eğer yüzeyde yağlı boya varsa üzeri amonyaklı su ile temizlenmelidir. Yüzey zımparalanarak boyaya hazır hale getirilir.
+
+Ev boyama esnasında oda içerisindeki eşyaların zarar görmemesi için üzeri naylonla kapatılmalı ya da oda içerisindeki eşyalar başka bir odaya taşınmalıdır. Odanın döşemesi, kapıları, süpürgelikleri, priz ve elektrik düğmeleri maskeleme bandı ile koruma altına alınmalıdır.
+
+Boya uygulamasına öncelikle tavandan başlanmalıdır. Tavan boyası bittikten sonra duvarların tavan ile birleştiği yerden duvar boyamasına geçilmelidir. Kestirme fırçası ile birleşim ve köşe kısımları düzgünce çekilmelidir. Daha sonra aşağıya doğru boyama devam etmeli ve tüm duvar rulo ile 2 kat olarak boyanmalıdır.
