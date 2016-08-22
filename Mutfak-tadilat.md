@@ -1,0 +1,3 @@
+[Mutfak tadilatı](http://www.yedigun.com/mutfak-tadilati) bireysel istek ve kullanım amacıyla uyum içinde olduğu zaman, yapılan uygulamanın memnuniyet oranı artmaktadır. Ülkemizde artan konut ihtiyacını karşılamak için birbiri ile aynı çok katlı ve daireli toplu konut yapımı hızla devam etmektedir. Yapılan araştırmalar konut sakinlerinin sıradan malzemeler ve birbiri ile aynı olan mutfaklarını ilginç olmayan, sıkıcı,yetersiz, kendilerini yansıtmayan mekanlar olduğunu ve kullanıcıların yaklaşık üçte birinin eski mutfaklarını tadilat ile kendi karakterlerini yansıtacak ve daha işlevsel mekanlara dönüştürdüklerini ortaya koymuştur.
+
+
