@@ -1,3 +1,3 @@
 Ev dekorasyonu öncesi konut ve yuva kavramlarının bilinmesi yapılacak uygulamanın amacının tam olarak belirlenmesine yardımcı olacaktır.Konutlar zaman ve teknolojik gelişmelere bağlı olarak estetik,  fonksiyonellik kültür ve geleneklere ait özgün tasarımları içerisinde yaşayanların kişisel imgelerini tasarım ve donatım ile bireysel farklılıklarını yansıtan yaşam alanlarıdır.
 
-Yapılan araştırmalara göre konutların yuva olma özelliğini koruyabilmeleri için bazı kriterler olduğu saptanmıştır.[yedigun](http://www.yedigun.com)
+Yapılan araştırmalara göre konutların yuva olma özelliğini koruyabilmeleri için bazı kriterler olduğu saptanmıştır.[yedigün](http://www.yedigun.com)
